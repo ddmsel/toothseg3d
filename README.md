@@ -27,7 +27,16 @@ cp /path/to/run_tgn.py .
 pip install torch numpy scipy scikit-learn trimesh
 ```
 
-Download the `tgnet_fps.h5` and `tgnet_bdl.h5` checkpoints from the links in the original repository's README and place them in `ckpts/`.
+Download the pretrained checkpoints from the original authors' Google Drive folder, linked in the Inference section of their README:
+
+https://drive.google.com/drive/folders/15oP0CZM_O_-Bir18VbSM8wRUEzoyLXby
+
+Download `ckpts(new).zip`, unzip it and place `tgnet_fps.h5` and `tgnet_bdl.h5` in `ckpts/`. The weights are not redistributed here because the original repository has no licence. The copies used for our work had these SHA-256 checksums:
+
+```
+024f585f20924c08eafced8fdc633015b0cc8bba04301d585b4cf7a0c02206b6  tgnet_fps.h5
+5ec7780d7d645af522c6f2888093e5ca8e11c631d0e13798d208ba2a157554d1  tgnet_bdl.h5
+```
 
 ## Usage
 
@@ -43,4 +52,4 @@ When orienting scans into this frame, use rotations only. A mirror image swaps l
 
 Used to segment the Bite2Text 3D scans that gave the true side labels in "Which side is which? An explainable machine learning audit of side labels in multi-view intraoral photographs" (Journal of Dentistry, submitted). Code for that paper: https://github.com/ddmsel/oralscan
 
-Please cite the ToothGroupNetwork authors and the 3DTeethSeg'22 challenge when using this.
+Please cite the ToothGroupNetwork authors and the 3DTeethSeg'22 challenge paper (https://arxiv.org/abs/2305.18277) when using this.
